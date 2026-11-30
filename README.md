@@ -19,6 +19,7 @@ Each session's notebooks and notes are in a folder named by its date. The talk s
 |---|---|---|
 | 10/21/26 | Setting up Git, VS Code and Python, and a brief introduction to Python | [10_21_26](10_21_26) |
 | 11/11/26 | The SVD and PCA: compressing data and finding patterns (Chapter 1) | [11_11_26](11_11_26) |
+| 12/2/26 | Learning as optimization: from regularized least squares to classification to neural networks (Chapters 4 and 6) | [12_2_26](12_2_26) |
 
 ### The book:
 
